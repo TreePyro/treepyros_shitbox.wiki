@@ -9,20 +9,20 @@ If you are running only 1 route on your map, use the primitive Bus Stop E2. If y
 
 # Setting up Bus E2
 Place the bus e2 anywhere on your bus, it does not matter. Wire everything as follows:
-*BusInfo[STRING] -> Whatever you are using to store the bus' information.
-*PassengerSeats[ARRAY] -> (For simfphys) The PassengerSeats[ARRAY] output; (For propbuilds) a wiremod Adv Entity Marker that is linked to all passenger pods.
-*Bus[ENTITY] -> The base prop for your bus.
-*Driver[ENTITY] -> (For simfphys) Driver[ENTITY] output; (For propbuilds) Pod controller's Driver[ENTITY] output
-*DriverSeat[ENTITY] -> The seat that the driver sits in (Note: NOT a Pod Controller). Simfphys has a respective output.
-*DisableStops -> Optional toggle button
+* BusInfo[STRING] -> Whatever you are using to store the bus' information.
+* PassengerSeats[ARRAY] -> (For simfphys) The PassengerSeats[ARRAY] output; (For propbuilds) a wiremod Adv Entity Marker that is linked to all passenger pods.
+* Bus[ENTITY] -> The base prop for your bus.
+* Driver[ENTITY] -> (For simfphys) Driver[ENTITY] output; (For propbuilds) Pod controller's Driver[ENTITY] output
+* DriverSeat[ENTITY] -> The seat that the driver sits in (Note: NOT a Pod Controller). Simfphys has a respective output.
+* DisableStops -> Optional toggle button
 
 And of course, you can wire stuff _from_ the bus E2 to various components, although completely cosmetic.
-*Output[STRING] -> Destination signs
-*RequestOutput[STRING] -> A wire text screen inside the bus that tells passengers whether or not they can request a stop
-*BusID[STRING] -> Whatever you need it for? (NOTE: This variable is entirely internal)
-*StopRequest -> Anything that needs to know whether or not a passenger has requested a stop. Wiremod Indicator recommended.
-*PassengerCount -> Shows how many passengers are in the bus. (DOES NOT ACCOUNT FOR PLAYER PASSENGERS)
-*MPH -> You know the drill.
+* Output[STRING] -> Destination signs
+* RequestOutput[STRING] -> A wire text screen inside the bus that tells passengers whether or not they can request a stop
+* BusID[STRING] -> Whatever you need it for? (NOTE: This variable is entirely internal)
+* StopRequest -> Anything that needs to know whether or not a passenger has requested a stop. Wiremod Indicator recommended.
+* PassengerCount -> Shows how many passengers are in the bus. (DOES NOT ACCOUNT FOR PLAYER PASSENGERS)
+* MPH -> You know the drill.
 
 Once everything is wired up, and you have planned out a route with its bus stops placed, you are good to go.
 
