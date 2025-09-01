@@ -26,6 +26,11 @@ And of course, you can wire stuff _from_ the bus E2 to various components, altho
 
 Once everything is wired up, and you have planned out a route with its bus stops placed, you are good to go.
 
+# Setting BusInfo[STRING]
+The bus E2 processes information in a very particular way. Usually, it is done in sections seperated by "/", with the 1st section being the bus' internal ID, the 2nd section being the final destination, and the 3rd section being the next scheduled stop.
+Example, according to [this map network](https://media.discordapp.net/attachments/574794483498090508/1407640736848937005/image.png?ex=68b60058&is=68b4aed8&hm=e82728d37fdf3f8d22a8723fd4f52603e4a6481d3c29fa78a8131bbe759cf1f6&=&format=webp&quality=lossless&width=1187&height=933), a #2 bus heading to Thunder's Bane that just left Dragon's Rock would have the following set as their BusInfo:
+* "SB 2/BTLN TBane/via Park 'n' Ride"
+
 # Picking up passengers
 NPC Passengers will appear around bus stops according to their respective config. Be sure to pick them up whenever you can, or else why even bother using these e2s?
 
