@@ -7,6 +7,8 @@ First of all, decide whether you only want to have 1 route on your map or multip
 
 If you are running only 1 route on your map, use the primitive Bus Stop E2. If you have multiple routes, use Bus Stop E2 V2.
 
+TODO: Configuring the E2
+
 # Setting up Bus E2
 Place the bus e2 anywhere on your bus, it does not matter. Wire everything as follows:
 * BusInfo[STRING] -> Whatever you are using to store the bus' information.
