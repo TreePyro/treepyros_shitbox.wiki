@@ -55,13 +55,11 @@ You can drop off passengers by using the ".busstop" command. This works regardle
 
 The formula for the amount of people that leave the bus is abs(ceil(random(1,6)*((X+1)/2))), where X is the number you provide in the command.
 
-* ".busstop -1" (Range 0-1): I like to use for scheduled stops that aren't so busy. Also for when an onbard Player requests a stop.
+* ".busstop -1" (Range 0-1): I like to use for scheduled stops that aren't so busy. Also for when an onbard player requests a stop. The E2 will hint you if a stop request is from a player instead of an NPC.
 * ".busstop 0" (Range 1-3): This is the default if you do not provide a number. Usually for the common bus stop with no busy locations nearby.
-* ".busstop 1" (Range 1-6): For the slightly busier bus stops, usually shopping areas.
+* ".busstop 1" (Range 1-6): For the slightly busier bus stops, usually shopping areas or big businesses.
 * ".busstop 2" (Range 2-9): Train stations, termini, etc
 * ".busstop 3" (Range 2-12): Terminating station for a bus
+* ".busstop 4" (Range 3-15): You shouldn't need this unless you !Really! wanna get people off your bus.
 
-Of course, for the touch of realism, you should also factor in the context of how many passengers you have onboard and where some of them got on to better decide how many should get off at any given stop.
-
-
-
+Of course, for the touch of realism, you should also factor in how many passengers you have onboard and where some of them got on to better decide how many should get off at any given stop. For example, someone who boarded the bus a small distance away from the terminating station may want to stay on the bus to travel the other direction.
