@@ -84,7 +84,7 @@ Create a Routes table. Every entry to this table should have its index set to wh
 Then, you can have each entry of the bus route set to entries from the Locations table.
 
 Example configuration:
-`Locations = table(
+```Locations = table(
     "BTLN Dragon's Rock/BTLN/Dragon's Rock",
     "Sandstone Power Park 'n' Ride/Sandstone/Park 'n' Ride",
     "BTLN Thunder's Bane/BTLN/Thunder's Bane"
@@ -94,4 +94,4 @@ Routes["NB 36",table] = table(
     Locations[1,string],
     Locations[2,string],
     Locations[3,string]
-)`
+)```
