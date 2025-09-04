@@ -76,6 +76,7 @@ Begin by making a new e2 from scratch and creating a Locations table. Each entry
 3rd segment - Second line of destination board
 
 For example, the Dragon's Rock train station is configured as such inside the sunsetgulch2 config:
+
 "BTLN Dragon's Rock;connections to routes 2, 16, and BTLN Trains/BTLN/Dragon's Rock"
 
 Once you have all your locations written down, you can start writing down the routes.
@@ -84,6 +85,7 @@ Create a Routes table. Every entry to this table should have its index set to wh
 Then, you can have each entry of the bus route set to entries from the Locations table.
 
 Example configuration:
+
 ```Locations = table(
     "BTLN Dragon's Rock/BTLN/Dragon's Rock",
     "Sandstone Power Park 'n' Ride/Sandstone/Park 'n' Ride",
