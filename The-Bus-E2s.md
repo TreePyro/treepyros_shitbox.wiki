@@ -65,3 +65,33 @@ The formula for the amount of people that leave the bus is abs(ceil(random(1,6)*
 * ".busstop 4" (Range 3-15): You shouldn't need this unless you !Really! wanna get people off your bus.
 
 Of course, for the touch of realism, you should also factor in how many passengers you have onboard and where some of them got on to better decide how many should get off at any given stop. For example, someone who boarded the bus a small distance away from the terminating station may want to stay on the bus to travel the other direction.
+
+# Pre-planned routes via config
+Be sure to refer to both this and the available ssg2 bus config to get an idea of how to configure a bus network
+
+Begin by making a new e2 from scratch and creating a Locations table. Each entry of this table should be a string, containing 3 segments seperated by a "/" in a similar manner to BusInfo.
+
+1st segment - Visible name, what gets displayed when announcing an upcoming stop
+2st segment - First line of destination board (Note that Bus E2 will include the route's number on its own)
+3rd segment - Second line of destination board
+
+For example, the Dragon's Rock train station is configured as such inside the sunsetgulch2 config:
+"BTLN Dragon's Rock;connections to routes 2, 16, and BTLN Trains/BTLN/Dragon's Rock"
+
+Once you have all your locations written down, you can start writing down the routes.
+Create a Routes table. Every entry to this table should have its index set to whatever route you want to plan out.
+
+Then, you can have each entry of the bus route set to entries from the Locations table.
+
+Example configuration:
+`Locations = table(
+    "BTLN Dragon's Rock/BTLN/Dragon's Rock",
+    "Sandstone Power Park 'n' Ride/Sandstone/Park 'n' Ride",
+    "BTLN Thunder's Bane/BTLN/Thunder's Bane"
+)
+
+Routes["NB 36",table] = table(
+    Locations[1,string],
+    Locations[2,string],
+    Locations[3,string]
+)`
