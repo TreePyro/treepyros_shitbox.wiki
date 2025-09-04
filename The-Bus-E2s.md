@@ -77,7 +77,7 @@ Begin by making a new e2 from scratch and creating a Locations table. Each entry
 
 For example, the Dragon's Rock train station is configured as such inside the sunsetgulch2 config:
 
-"BTLN Dragon's Rock;connections to routes 2, 16, and BTLN Trains/BTLN/Dragon's Rock"
+```"BTLN Dragon's Rock;connections to routes 2, 16, and BTLN Trains/BTLN/Dragon's Rock"```
 
 Once you have all your locations written down, you can start writing down the routes.
 Create a Routes table. Every entry to this table should have its index set to whatever route you want to plan out.
