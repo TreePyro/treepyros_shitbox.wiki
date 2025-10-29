@@ -1,4 +1,4 @@
-One-Man Two Man Crew is an E2 that, in Trainbuild, allows you to take the role of both the Conductor and the Engineer, in the fact that the conductor can act as the boots on the ground.
+One-Man Two Man Crew is an E2 that, in Trainbuild, allows you to take the role of both the Conductor and the Engineer, in the fact that the conductor can act as the boots on the ground while the engineer makes smaller maneuvers around a yard.
 
 To set up the E2, place it anywhere on your locomotive, and wire "Enable" to a toggled button that only outputs 1 if the locomotive is being used, such as Engine Run or MU_Master. Then, wire "Engineer Seat[ENTITY]" to the seat that is used when controlling the locomotive, and "Teleport" to a **Wiremod Numpad Input**. Do not wire Teleport to a Pod Controller output, since this will make you unable to teleport back to the Engineer seat after you teleport to the Conductor position.
 
