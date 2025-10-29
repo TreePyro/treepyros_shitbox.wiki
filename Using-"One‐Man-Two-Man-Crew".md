@@ -4,7 +4,7 @@ To set up the E2, place it anywhere on your locomotive, and wire "Enable" to a t
 
 **Note: Do NOT wire any of the inputs to a Wiremod Pod Controller.** Doing so may prevent you from warping back to the Engineer seat.
 
-Once you've finished wiring up the E2, try teleporting a little bit to get a feel of how the E2 works. Note that if you are outside of the Engineer seat, using Teleport will send you back to the Engineer seat regardless of if you previously were in the Conductor position, and warping while not in the engineer seat will always change the Conductor's position.
+Once you've finished wiring up the E2, try teleporting a little bit to get a feel of how the E2 works. Note that if you are outside of the Engineer seat, using Teleport will send you back to the Engineer seat regardless of if you previously were in the Conductor position, and warping while not in the engineer seat will always change the Conductor's position to wherever you were upon teleporting.
 
 You can also configure various things inside the E2, such as the conductor's model, the animation they use when standing or noclipping, and whether or not the Conductor will lock the seat that they're in.
 
