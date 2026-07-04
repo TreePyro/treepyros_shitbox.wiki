@@ -22,3 +22,7 @@ Simply place the E2 on your locomotive and wire Engineer, Conductor, and Brakema
 3. From Cab Seat E2, wire the Stepseats[ARRAY] input to the advanced entity marker's Entities[ARRAY] output.
 4. Press 1 for Engineer seat, 2 for Conductor seat, and 3 for Brakeman seat.
 *  Note: If the owner attempts to warp to an occupied seat, it will eject the player occupying the seat. If anyone else tries, they won't be warped and will instead be informed that the seat is occupied.
+
+### Compatability with "Hide & Show Panels"
+This E2 can work in conjunction with "Hide & Show Panels" in the following manner:
+* You can wire Stepseats[ARRAY] to the same Advanced Entity Marker that Hide & Show Panels' Entities[ARRAY] is wired to
